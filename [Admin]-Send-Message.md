@@ -14,7 +14,7 @@ POST
 
 ### Post Body
 #### Message
-https://github.com/FUNTEKco/chat-server-document/wiki/%5BMessage%5D-Format
+https://github.com/imkit/imkit-public-doc/wiki/%5BMessage%5D-Format
 
 | Field         | Type   | Description          |
 | ------------- | ------ | -------------------- |
