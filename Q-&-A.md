@@ -4,3 +4,14 @@ Ans:
 1. 可以只回 200，不回訊息。
 2. Message 欄位只放 text。
 3. flex 放在 contents 欄位，template 放在 template 欄位 (請參考 https://github.com/imkit/imkit-public-doc/wiki/%5BMessage%5D-Format#flex )，這部分是完全對照 LINE 的訊息格式 https://developers.line.biz/en/reference/messaging-api/#flex-message。
+
+Q2. 我們主動 send message 時 
+    a. 昨天看到的 endpoint 好像沒有在文件裡
+    b. Header: API_KEY 要傳 ?
+    c. Post Body
+       i. 哪些欄位是必須? 是否可以只傳 room, message, messageType, sender 四個
+       ii. room 填 webhook 收到的 room id 即可?
+       iii. sender 要填?
+
+
+
