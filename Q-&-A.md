@@ -21,15 +21,15 @@ c.i 可以只傳只傳 room, message, messageType, sender 四個
 c.ii 對，就是要send message到哪個room, 就填哪個room id
 c.iii sender 請填 **ho2** (ho2 是我們預先建立好的帳號) 以下是範例:
 
-POST /messages/ HTTP/1.1
-API_KEY: API KEY
-Content-Type: application/json; charset=utf-8
-Host: Chat Server Host Name
-Connection: close
-User-Agent: Paw/3.1.8 (Macintosh; OS X/10.13.6) GCDHTTPRequest
-Content-Length: 75
+`POST /messages/ HTTP/1.1`
+`API_KEY: API KEY`
+`Content-Type: application/json; charset=utf-8`
+`Host: Chat Server Host Name`
+`Connection: close`
+`User-Agent: Paw/3.1.8 (Macintosh; OS X/10.13.6) GCDHTTPRequest`
+`Content-Length: 75`
 
-{"room":"demo-room","message":"hhhooo","messageType":"text","sender":"ho2"}
+`{"room":"demo-room","message":"hhhooo","messageType":"text","sender":"ho2"}`
 
 
 
