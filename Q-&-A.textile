@@ -21,15 +21,24 @@ c.i 可以只傳只傳 room, message, messageType, sender 四個
 c.ii 對，就是要send message到哪個room, 就填哪個room id
 c.iii sender 請填 **ho2** (ho2 是我們預先建立好的帳號) 以下是範例:
 
-`POST /messages/ HTTP/1.1`
-`API_KEY: API KEY`
-`Content-Type: application/json; charset=utf-8`
-`Host: Chat Server Host Name`
-`Connection: close`
-`User-Agent: Paw/3.1.8 (Macintosh; OS X/10.13.6) GCDHTTPRequest`
-`Content-Length: 75`
+POST /messages/ HTTP/1.1
+API_KEY: API KEY
+Content-Type: application/json; charset=utf-8
+Host: Chat Server Host Name
+Connection: close
+User-Agent: Paw/3.1.8 (Macintosh; OS X/10.13.6) GCDHTTPRequest
+Content-Length: 75
 
-`{"room":"demo-room","message":"hhhooo","messageType":"text","sender":"ho2"}`
+{"room":"demo-room","message":"hhhooo","messageType":"text","sender":"ho2"}
+
+
+Q3. 這個 commit https://github.com/imkit/imkit-webchat-ios-demo-app/commit/77319a263fee05197b33b743a50306bb5f4f6e10#diff-d5f640b99ec516085dbffb251986401ebbe77db66ecf0ddff2a1afc92c981ba4, 是把 webhook 直接寫在 ios swift code 裡?
+Ans: Yes, 在 demo 時，我們採用將 webhook url 放在 app 內的方式，比較快速。
+
+a. 按照規劃應該會經過 chat server, 那直接在 client 裡寫的目的是?
+Ans: 因為目前是 demo，所以採用這種方式。正式的使用方式會在 chat server 內的環境變數來設置。
+b. 這樣 webhook 改了, ios code 也要改?
+Ans: Yes, 目前是這樣沒錯。
 
 
 
